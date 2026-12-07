@@ -3,14 +3,14 @@
 The offline refinement test in cap-reference (`test_spec_refinement.py`) drives the reference
 ``ReservationManager`` and a minimal port of the TLA+ transition relation through 200 *synthetic*
 randomized traces and asserts step-by-step equivalence. This module closes the same spec<->code
-gap from the other end: it validates the ACTUAL RUNTIME traces the shipped cap-pangaea arbiter
+gap from the other end: it validates the ACTUAL RUNTIME traces the shipped field-deployment arbiter
 produces -- its authoritative transaction log (``reservation_txlog.jsonl``) -- against the spec's
 allowed transition relation, both online (as a transition is emitted) and offline (replaying the
 persisted log of any committed campaign run). So the evidence is "every reservation transition the
 implementation actually took, in every experiment, is a transition the spec permits", at the scale
 of the whole fault-injection and handover campaigns rather than a synthetic sample.
 
-The cap-pangaea arbiter runs the DENY-on-busy regime (``ReservationManager`` emits
+The field-deployment arbiter runs the DENY-on-busy regime (``ReservationManager`` emits
 GRANTED / DENIED / RELEASED / HANDOVER / EXPIRED; see ``coordination/reservation.py``). The spec
 guards a conforming trace must satisfy, replayed over the holder state reconstructed from the log:
 

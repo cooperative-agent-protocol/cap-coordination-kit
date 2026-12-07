@@ -1,6 +1,9 @@
 # cap-coordination-kit
 
-A small, dependency-light **protocol-logic** carve of the CAP reference
+> [!IMPORTANT]
+> **Archived v1 Reproduction Package (RFC-0003 Generation):** Active development of CAP spatial mutual exclusion, silent-peer absence certification (Shape-Pose Sieve), and active witness handover has moved to **CAP v2 (RFC-0004)** in [`cap-spec`](https://github.com/cooperative-agent-protocol/cap-spec) and [`cap-reference`](https://github.com/cooperative-agent-protocol/cap-reference) (`cap_sdk.authority`). This repository is preserved for historical reproducibility of v1 zone-reservation experiments.
+
+A small, dependency-light **protocol-logic** carve of the v1 CAP reservation
 implementation. It contains **only protocol logic** — no LLM agents, no path
 planner, no physics simulator — so that the protocol-level results in the CAP
 paper *"Ownership and occupancy in shared-zone handover for autonomous earthwork
